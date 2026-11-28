@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aff2b59de2c4a0c96d6b848990b46af, type: 3}
+  m_Name: IronPanthers
+  m_EditorClassIdentifier: 
+  teamNumber: 5026
+  teamName: Iron Panthers
+  robotImage: {fileID: 0}
+  mainRobot:
+    displayName: Iron Panthers
+    robotPrefab: {fileID: 4442816040064609457, guid: 7b275e13ea26bfffeb51e490c0f8a01b,
+      type: 3}
+    mainMenuPrefab: {fileID: 2306551998419828173, guid: dcbcd6cc100ee7d78badc24b0fe446ce,
+      type: 3}
+    spawnSelectionPrefab: {fileID: 7707177930188816301, guid: 146fd3230fa1eebdeb123e09a9aa19c6,
+      type: 3}
+    preloadGamePiece: {fileID: 0}
+    tutorialCards:
+    - {fileID: 5467999984520756469, guid: 4c6b337a5fc21a7f280d61c742b87d08, type: 3}
+    - {fileID: 8610213636507364325, guid: aee2dbf9d764d2a3fbfe2b1b8a8887d9, type: 3}
+    - {fileID: 240052960361202002, guid: b80164ad7ce3738568e9edd126cbee6a, type: 3}
+  alternateRobots: []
+  autoClimbs: 0
